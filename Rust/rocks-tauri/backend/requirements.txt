@@ -1,0 +1,10 @@
+customtkinter
+pillow
+psutil
+yt-dlp
+python-lucide
+cairosvg
+moviebox-api
+fastapi
+uvicorn[standard]
+websockets

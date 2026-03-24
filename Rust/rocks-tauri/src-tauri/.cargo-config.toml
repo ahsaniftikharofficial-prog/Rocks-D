@@ -1,0 +1,16 @@
+# Copy this file to: C:\Users\Ahsan K. Mughal\.cargo\config.toml
+# (create the .cargo folder if it doesn't exist)
+
+[net]
+retry = 10          # retry 10 times instead of 3
+timeout = 120       # wait 120 seconds instead of 30
+
+[http]
+timeout = 120
+low-speed-limit = 1  # allow as slow as 1 byte/sec (default is 10)
+
+[source.crates-io]
+replace-with = "sparse-crates-io"
+
+[source.sparse-crates-io]
+registry = "sparse+https://index.crates.io/"
